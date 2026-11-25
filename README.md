@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Abillion Domain Security](https://apis.io/security/abillion/abillion-domain-security/)
+- [abillion Domain Security](https://apis.io/security/abillion/abillion-domain-security/)
 
 ## Where to find this API
 
